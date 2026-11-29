@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "11/29/2026 04:46 AM",
+  "lastUpdated": "11/29/2026 08:47 AM",
   "appointments": [
     {
       "jobId": "cmwzh2uy3000h3c8gieoccqmh",
-      "status": "scheduled",
+      "status": "on_my_way",
       "appointmentTime": "8:00 AM",
       "customerFirstName": "Kathryn",
       "customerLastName": "Akhtar",
@@ -16,7 +16,7 @@
     },
     {
       "jobId": "cmwzh24y6000hdptqjde25vml",
-      "status": "scheduled",
+      "status": "on_my_way",
       "appointmentTime": "9:00 AM",
       "customerFirstName": "Kathryn",
       "customerLastName": "Akhtar",
@@ -29,7 +29,7 @@
     },
     {
       "jobId": "cmwzh14bs00023c8g64y3vgdw",
-      "status": "scheduled",
+      "status": "on_my_way",
       "appointmentTime": "10:00 AM",
       "customerFirstName": "Masood",
       "customerLastName": "Akhtar",
