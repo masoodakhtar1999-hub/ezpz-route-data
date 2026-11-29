@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "11/29/2026 12:04 PM",
+  "lastUpdated": "11/29/2026 12:52 PM",
   "appointments": [
     {
       "jobId": "cmwzh2uy3000h3c8gieoccqmh",
-      "status": "arrived",
+      "status": "done",
       "appointmentTime": "8:00 AM",
       "customerFirstName": "Kathryn",
       "customerLastName": "Akhtar",
