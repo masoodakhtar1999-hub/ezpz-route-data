@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "12/20/2026 02:44 PM",
+  "lastUpdated": "12/20/2026 03:27 PM",
   "appointments": [
     {
       "jobId": "cmwzh2uy3000h3c8gieoccqmh",
@@ -24,19 +24,6 @@
       "customerPhone": "+17133031950",
       "streetAddress": "28303 Huffman Cleveland Road",
       "city": "Huffman",
-      "technicianId": "cmvw3kawz000bk1loss6rn38w",
-      "technicianName": "Masood"
-    },
-    {
-      "jobId": "cmwzh14bs00023c8g64y3vgdw",
-      "status": "on_my_way",
-      "appointmentTime": "10:00 AM",
-      "customerFirstName": "Masood",
-      "customerLastName": "Akhtar",
-      "customerName": "Masood Akhtar",
-      "customerPhone": "+17133031950",
-      "streetAddress": "19123 Aquatic Drive",
-      "city": "Humble",
       "technicianId": "cmvw3kawz000bk1loss6rn38w",
       "technicianName": "Masood"
     },
